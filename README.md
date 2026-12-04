@@ -24,13 +24,8 @@ Terakhir, kita sebagai pelajar harus menjaga nama baik bangsa Indonesia dengan m
   <p>Tidak hanya itu, pelajar Indonesia juga harus kreatif, mandiri, dan mampu mengikuti perkembangan zaman. Kita harus menggunakan ilmu pengetahuan dan teknologi untuk hal-hal yang bermanfaat, bukan untuk kegiatan yang merugikan diri sendiri maupun orang lain. Dengan memiliki pengetahuan, keterampilan, dan akhlak yang baik, kita dapat menjadi pelajar yang membanggakan keluarga, sekolah, dan negara.
   Serta mampu bersaing dengan pelajar dari negara lain. Kita juga harus terus mengembangkan potensi yang kita miliki agar dapat menciptakan berbagai inovasi dan prestasi. Dengan begitu, kita tidak hanya menjadi generasi yang mengikuti perkembangan zaman, tetapi juga menjadi generasi yang mampu membawa Indonesia menuju masa depan yang lebih cerah.
 
-</p>
-
-</p>Sebagai penutup, saya berharap seluruh pelajar SMPN 1 Cipanas dapat menjadi generasi muda yang berprestasi, berakhlak mulia, dan mampu memberikan kontribusi positif bagi bangsa Indonesia. Mari kita bersama-sama menjaga nama baik sekolah, membanggakan guru dan orang tua, serta membuktikan bahwa pelajar SMPN 1 Cipanas mampu menjadi generasi penerus bangsa yang hebat. Dari SMPN 1 Cipanas, untuk Indonesia yang lebih maju!
-</p>
 
 
-</p>Tanzil Ulila Azmi
-7-A</p>
+</p>Azil</p>
 </body>
 </html>
