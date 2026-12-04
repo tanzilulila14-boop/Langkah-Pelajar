@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="Langkah Pelajar: hal-hal positif yang dapat dilakukan pelajar Indonesia untuk belajar, berkarya, dan berkontribusi bagi bangsa.">
+  <title>Langkah Pelajar — Apa yang Harus Dilakukan Pelajar Indonesia?</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #173238;
+      --muted: #587176;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --mint: #e8f5f1;
+      --cream: #fbfaf6;
+      --line: #dce9e4;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+    a { color: inherit; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      max-width: 1080px;
+      margin: auto;
+      padding: 1rem 1.5rem;
+    }
+    .brand { color: var(--teal-dark); font-weight: 800; letter-spacing: .02em; text-decoration: none; }
+    .topbar a:last-child { color: var(--teal-dark); font-size: .95rem; font-weight: 650; text-decoration: none; }
+    .hero {
+      overflow: hidden;
+      position: relative;
+      padding: clamp(4rem, 9vw, 7rem) 1.5rem;
+      background: linear-gradient(135deg, #e5f4ed, #e8f4f7 65%, #f6f1df);
+      text-align: center;
+    }
+    .hero::after {
+      position: absolute;
+      right: -5rem;
+      bottom: -11rem;
+      width: 25rem;
+      height: 25rem;
+      border: 1px solid rgba(15, 118, 110, .13);
+      border-radius: 50%;
+      box-shadow: 0 0 0 35px rgba(15, 118, 110, .035), 0 0 0 75px rgba(15, 118, 110, .025);
+      content: "";
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 780px; margin: auto; }
+    .eyebrow { margin: 0 0 .75rem; color: var(--teal-dark); font-size: .8rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { max-width: 740px; margin: 0 auto 1rem; font-size: clamp(2.2rem, 6vw, 4.2rem); line-height: 1.12; letter-spacing: -.045em; }
+    .hero p:last-child { max-width: 590px; margin: 0 auto; color: var(--muted); font-size: 1.08rem; }
+    main { max-width: 880px; margin: auto; padding: 3.5rem 1.5rem 4rem; }
+    .intro { margin: 0 auto 2rem; color: var(--muted); font-size: 1.08rem; }
+    .principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0 3rem; }
+    .card { padding: 1.35rem 1.4rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--white); box-shadow: 0 8px 26px rgba(23, 50, 56, .04); }
+    .card h2 { margin: 0 0 .35rem; color: var(--teal-dark); font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .96rem; }
+    .article { padding: 2rem clamp(1.25rem, 5vw, 3rem); border-radius: 1.25rem; background: var(--white); box-shadow: 0 10px 40px rgba(23, 50, 56, .06); }
+    .article h2 { margin: 0 0 1rem; font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.3; }
+    .article p { margin: 0 0 1.1rem; }
+    .article p:last-child { margin-bottom: 0; }
+    .quote { margin: 2rem 0 0; padding: 1.2rem 1.4rem; border-left: 4px solid var(--teal); border-radius: 0 .75rem .75rem 0; background: var(--mint); color: var(--teal-dark); font-size: 1.05rem; font-weight: 650; }
+    footer { padding: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); text-align: center; font-size: .9rem; }
+    @media (max-width: 600px) {
+      .topbar { padding-inline: 1.1rem; }
+      .principles { grid-template-columns: 1fr; }
+      main { padding: 2.5rem 1.1rem 3rem; }
+      .article { padding: 1.5rem 1.2rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#beranda">Langkah Pelajar</a>
+    <a href="#bacaan">Baca artikel ↓</a>
+  </header>
+
+  <section class="hero" id="beranda" aria-labelledby="judul">
+    <div class="hero-inner">
+      <p class="eyebrow">Belajar • Bertumbuh • Berkontribusi</p>
+      <h1 id="judul">Apa yang Harus Dilakukan Pelajar Indonesia?</h1>
+      <p>Langkah-langkah sederhana untuk menjadi pelajar yang berilmu, berkarakter, dan membawa dampak baik bagi Indonesia.</p>
+    </div>
+  </section>
+
+  <main>
+    <p class="intro">Menjadi pelajar bukan hanya tentang mendapatkan nilai. Ini juga tentang membangun kebiasaan baik, mengembangkan potensi, dan menyiapkan diri untuk masa depan.</p>
+
+    <section class="principles" aria-label="Nilai utama pelajar">
+      <article class="card">
+        <h2>📚 Rajin belajar</h2>
+        <p>Gunakan waktu dengan baik, tekun menuntut ilmu, dan jangan takut bertanya.</p>
+      </article>
+      <article class="card">
+        <h2>🤝 Berkarakter baik</h2>
+        <p>Biasakan disiplin, jujur, sopan, bertanggung jawab, dan menghargai sesama.</p>
+      </article>
+      <article class="card">
+        <h2>🌱 Peduli sekitar</h2>
+        <p>Jaga kebersihan, taati aturan, lestarikan budaya, dan saling membantu.</p>
+      </article>
+      <article class="card">
+        <h2>💡 Terus berkembang</h2>
+        <p>Jadilah kreatif dan mandiri, serta gunakan teknologi untuk hal yang bermanfaat.</p>
+      </article>
+    </section>
+
+    <article class="article" id="bacaan">
+      <h2>Peran pelajar untuk masa depan Indonesia</h2>
+      <p>Menurutku, yang harus dilakukan pelajar Indonesia adalah rajin belajar dan bersungguh-sungguh dalam menuntut ilmu. Kita harus memanfaatkan waktu dengan baik, tidak malas, serta selalu berusaha menjadi lebih baik.</p>
+      <p>Selain itu, pelajar Indonesia harus memiliki sikap disiplin, jujur, sopan, dan bertanggung jawab. Kita juga harus menghormati guru, menyayangi orang tua, serta menghargai teman tanpa membeda-bedakan.</p>
+      <p>Kita sebagai pelajar harus menjaga nama baik bangsa Indonesia dengan melakukan hal-hal positif. Misalnya, menjaga kebersihan lingkungan, menaati peraturan, melestarikan budaya, dan menggunakan media sosial secara bijak.</p>
+      <p>Dalam menghadapi kesulitan, kita tidak boleh mudah menyerah. Teruslah berusaha, berani mencoba hal baru, dan saling membantu. Kegagalan bukan akhir, melainkan kesempatan untuk belajar dan mencoba kembali.</p>
+      <p>Pelajar juga dapat menunjukkan rasa cinta tanah air dengan menghargai perjuangan para pahlawan, mengenal budaya Indonesia, serta ikut menjaga persatuan. Perbedaan suku, agama, dan budaya adalah kekayaan yang harus kita hormati.</p>
+      <p>Tidak hanya itu, pelajar Indonesia perlu kreatif, mandiri, dan mampu mengikuti perkembangan zaman. Gunakan ilmu pengetahuan dan teknologi untuk hal-hal yang bermanfaat. Kembangkan potensi diri agar dapat menciptakan inovasi dan meraih prestasi, serta mampu bersaing dengan pelajar dari negara lain.</p>
+      <p class="quote">Mulailah dari langkah kecil hari ini. Belajar dengan tekun, berbuat baik, dan terus bertumbuh demi masa depan Indonesia.</p>
+    </article>
+  </main>
+
+  <footer>Ditulis oleh Azil · Langkah Pelajar</footer>
+</body>
+</html>
