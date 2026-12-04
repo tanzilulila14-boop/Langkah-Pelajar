@@ -8,7 +8,7 @@
 <body>
 <center><h1>Apa yang Harus Dilakukan Pelajar Indonesia?</h1></center>
 
-<marquee bgcolor="skyblue" behavior="alternate" direction="">SATRIA</marquee>
+<marquee bgcolor="skyblue" behavior="alternate" direction="">Pelajar Indonesia</marquee>
 
 <p>Menurutku, yang harus dilakukan pelajar Indonesia adalah rajin belajar dan bersungguh-sungguh dalam menuntut ilmu. Kita harus memanfaatkan waktu dengan baik, tidak malas, serta selalu berusaha meningkatkan kemampuan diri agar bisa meraih cita-cita.
 
